@@ -64,7 +64,7 @@ const Navbar = () => {
     <header>
       <nav className={clsx(styles.navbar)} id="nav">
         <Link href="/browse" aria-label="Netflix" className={styles.logo}>
-          Netflix
+          Notflix
         </Link>
         <div className={styles.primaryNavigation}>
           <ul>

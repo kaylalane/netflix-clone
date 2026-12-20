@@ -35,7 +35,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Netflix Clone</title>
+        <title>Notflix Clone</title>
         <meta name="description" content="Netflix Clone" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
@@ -45,14 +45,7 @@ export default function Home() {
       <div className={styles.featuredMedia}>
         <div className={styles.featuredInfo}>
           <div className={styles.netflixTag}>
-            <Image
-              src={"/netflix-logo-sm.png"}
-              alt="logo"
-              className={styles.logoSm}
-              width={20}
-              height={30}
-              loading="eager"
-            />
+            
             <p>Series</p>
           </div>
 
